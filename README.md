@@ -14,7 +14,7 @@ Notebooks from the Warwick Business School module IB2AD0 (Data Science and Gener
 | [4.01 Decision Trees](4_01_Decision_Trees.ipynb) | Decision trees tuned with randomised search | Re-tuned for macro recall (macro recall 0.91) and wrote up the result |
 | [4.01 Linear Regression](4_01_Linear_Regression_%28statistics_vs_machine_learning%29.ipynb) | Linear regression as statistics versus machine learning | None, run end to end |
 | [4.02 Logistic Regression](4_02_Logistics_Regression.ipynb) | Logistic regression for classification | None, run end to end |
-| [5.02 Modelling Hackathon](5_02_Modelling_Hackathon.ipynb) | Predicting whether a student passes | Compared tuned logistic regression, random forest and gradient boosting on macro F1; logistic regression scored best but none clearly beat always predicting pass |
+| [5.02 Modelling Hackathon](5_02_Modelling_Hackathon.ipynb) | Predicting whether a student passes | Compared tuned logistic regression, random forest and gradient boosting on macro F1; logistic regression scored best. On accuracy none beat always predicting pass (0.71 against about 0.74), on macro F1 all did (0.55 to 0.62 against about 0.42), and the 28-row test set is too small to separate them |
 | [6.01 Logistic Regression in PyTorch](6_01_logistic_regression_in_pytorch.ipynb) | Logistic regression built in PyTorch | None, run end to end |
 | [6.02 DNN 101](6_02_DNN_101.ipynb) | A first deep neural network for regression | Trained for 1,000 epochs and compared network architectures against linear regression; results vary between runs because no random seed is set |
 | [6.03 ML in Practice](6_03_ML_in_practice.ipynb) | Machine learning in practice | None, run end to end |
