@@ -19,7 +19,7 @@ Notebooks from the Warwick Business School module IB2AD0 (Data Science and Gener
 | [6.02 DNN 101](6_02_DNN_101.ipynb) | A first deep neural network for regression | Trained for 1,000 epochs and compared network architectures against linear regression; results vary between runs because no random seed is set |
 | [6.03 ML in Practice](6_03_ML_in_practice.ipynb) | Machine learning in practice | None, run end to end |
 | [6.X Fundamental Math for Deep Learning](6_X_fundamental_math_for_DL.ipynb) | Maths behind deep learning | None, run end to end |
-| [7.X The Illustrated Self-Attention](7_X_illustrated_self_attention_.ipynb) | Self-attention | None, run end to end. The tutorial is by Manuel Romero; I ran it and did not write it |
+| [7.X The Illustrated Self-Attention](7_X_illustrated_self_attention_.ipynb) | Self-attention | None, run end to end. The tutorial is based on an article by Raimi Karim, with the Colab made by Manuel Romero; I ran it and did not write it |
 
 ## Still to add
 
