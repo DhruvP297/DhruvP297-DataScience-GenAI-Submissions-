@@ -28,4 +28,4 @@ Notebooks from the Warwick Business School module IB2AD0 (Data Science and Gener
 ## Notes
 
 - The datasets (`fake_sales.xlsx`, `students.csv` and `students_two.csv`) come from the module and are not included here.
-- AI use: the exercise code was generated with Gemini in Colab, using prompts typed on my behalf by Claude working in my browser. I ran the code and checked it against the notebook outputs. Where a prompt was used, it is quoted in the notebook.
+- AI use: the exercise code was generated with Gemini in Colab, using prompts. I ran the code and checked it against the notebook outputs. Where a prompt was used, it is quoted in the notebook.
